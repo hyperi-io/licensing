@@ -22,7 +22,6 @@ applies. It is not part of the default public license grant.
 | [`LICENSE`](LICENSE) | Business Source License 1.1 (BUSL-1.1) -- verbatim frame, HyperI parameters, the Additional Use Grant, and the Affiliate + Australia annexures as delineated, independently-severable sections |
 | [`AI-TRAINING-POLICY.md`](AI-TRAINING-POLICY.md) | AI / Machine Learning terms (separate, severable instrument) |
 | [`COMMERCIAL.md`](COMMERCIAL.md) | Commercial licensing requirements and corporate group rules |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Contribution guidelines (DCO, Conventional Commits, semantic-release) |
 | [`SECURITY.md`](SECURITY.md) | Vulnerability disclosure policy |
 | [`robots.txt`](robots.txt) | AI training crawler blocklist (permits standard search indexing) |
 | [`third-party/`](third-party) | GPL and LGPL texts, verbatim from SPDX license-list-data v3.29.0, for the THIRD-PARTY-NOTICES hyperi-ci generates. Not HyperI licences |
@@ -48,7 +47,7 @@ These files are the canonical source for all HyperI repositories. To set up a ne
 # Clone and copy to your new repository
 git clone https://github.com/hyperi-io/licensing.git /tmp/licensing
 cp /tmp/licensing/LICENSE /tmp/licensing/COMMERCIAL.md \
-   /tmp/licensing/CONTRIBUTING.md /tmp/licensing/SECURITY.md \
+   /tmp/licensing/SECURITY.md \
    /tmp/licensing/AI-TRAINING-POLICY.md /tmp/licensing/robots.txt \
    /path/to/new-repo/
 ```
