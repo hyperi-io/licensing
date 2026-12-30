@@ -23,6 +23,7 @@ applies. It is not part of the default public license grant.
 | [`AI-TRAINING-POLICY.md`](AI-TRAINING-POLICY.md) | AI / Machine Learning terms (separate, severable instrument) |
 | [`COMMERCIAL.md`](COMMERCIAL.md) | Commercial licensing requirements and corporate group rules |
 | [`SECURITY.md`](SECURITY.md) | Vulnerability disclosure policy |
+| [`LAYOUT.md`](LAYOUT.md) | Where LICENSE, NOTICE and third-party licence texts go in a repository, and what a published package ships |
 | [`robots.txt`](robots.txt) | AI training crawler blocklist (permits standard search indexing) |
 | [`third-party/`](third-party) | GPL and LGPL texts, verbatim from SPDX license-list-data v3.29.0, for the THIRD-PARTY-NOTICES hyperi-ci generates. Not HyperI licences |
 
@@ -58,6 +59,8 @@ version converts on the third anniversary of its first public distribution under
 BUSL-1.1; and the Affiliate and Australia annexures travel with it as sections of
 the same file.
 
+A repository that holds third-party code also needs a `NOTICE` and the licence text of each component. [LAYOUT.md](LAYOUT.md) says where they go, with an example.
+
 ### PyPI / Python Packages
 
 For Python packages distributed via PyPI, include the AI training policy
@@ -74,6 +77,8 @@ classifiers = ["License :: Other/Proprietary License"]
 "AI Training Policy" = "https://github.com/hyperi-io/licensing/blob/main/AI-TRAINING-POLICY.md"
 "Commercial Licensing" = "https://github.com/hyperi-io/licensing/blob/main/COMMERCIAL.md"
 ```
+
+Where the repository has a `NOTICE` or a `LICENSES/` folder, add `"NOTICE"` or `"LICENSES/*"` to `license-files`.
 
 ## Maintenance
 
